@@ -1,0 +1,21 @@
+{
+  "name": "pi-caveman",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Pi package that bundles caveman skills with an auto-load extension.",
+  "author": "Nik Todorov <ntodorov@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:ntodorov/pi-caveman.git"
+  },
+  "keywords": ["pi-package", "pi", "skills", "extension", "caveman"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  }
+}
